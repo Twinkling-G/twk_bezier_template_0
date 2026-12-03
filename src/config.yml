@@ -1,0 +1,140 @@
+# TwkBezierTemplate Plugin by HuangCong(Twinkling)
+max_history_depth: 32 #>=0
+draw_interval: 12 #tick, >0
+bzr_directory:
+info_directory:
+schematic_directory:
+
+terminator_block: BARRIER
+pen_tool: IRON_INGOT
+move_tool: GOLD_INGOT
+select_tool: CLAY_BRICK
+mark_tool: NETHER_BRICK_ITEM
+
+pattern:
+  #color number is value ranging from 0 to 1
+  mark:
+    particle: DRAGON_BREATH
+    cycle: 1 #>0
+    # color:
+    #   r: 1
+    #   g: 1
+    #   b: 1
+
+  focus:
+    particle: FLAME
+    cycle: 1 #>0
+    # color:
+    #   r: 1
+    #   g: 1
+    #   b: 1
+
+  anchor:
+    particle: FOOTSTEP
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 1
+    #   b: 0
+    
+
+  handle0:
+    particle: FOOTSTEP
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 1
+    #   b: 0
+    
+
+  handle1:
+    particle: FOOTSTEP
+    cycle: 1 #>0
+    # color:
+    #   r: 0
+    #   g: 1
+    #   b: 0
+    
+
+  handle0_line:
+    particle: REDSTONE
+    cycle: 2 #>0
+    point_offset: 0
+    point_interval: 0.5 #>0
+    color:
+      r: 1
+      g: 0.8
+      b: 0.3
+    
+
+  handle1_line:
+    particle: REDSTONE
+    cycle: 2 #>0
+    point_offset: 0
+    point_interval: 0.5 #>0
+    color:
+      r: 1
+      g: 0.5
+      b: 0.5
+    
+
+  bezier:
+    particle: END_ROD
+    cycle: 5 #>0
+    max_point_interval: 1 #>0
+    # color:
+    #   r: 1
+    #   g: 0
+    #   b: 1
+    
+
+#  particle_list
+#    EXPLOSION_NORMAL
+#    EXPLOSION_LARGE
+#    EXPLOSION_HUGE
+#    FIREWORKS_SPARK
+#    WATER_BUBBLE
+#    WATER_SPLASH
+#    WATER_WAKE
+#    SUSPENDED
+#    SUSPENDED_DEPTH
+#    CRIT
+#    CRIT_MAGIC
+#    SMOKE_NORMAL
+#    SMOKE_LARGE
+#    SPELL
+#    SPELL_INSTANT
+#    SPELL_MOB
+#    SPELL_MOB_AMBIENT
+#    SPELL_WITCH
+#    DRIP_WATER
+#    DRIP_LAVA
+#    VILLAGER_ANGRY
+#    VILLAGER_HAPPY
+#    TOWN_AURA
+#    NOTE
+#    PORTAL
+#    ENCHANTMENT_TABLE
+#    FLAME
+#    LAVA
+#    FOOTSTEP
+#    CLOUD
+#    REDSTONE
+#    SNOWBALL
+#    SNOW_SHOVEL
+#    SLIME
+#    HEART
+#    BARRIER
+#    ITEM_CRACK
+#    BLOCK_CRACK
+#    BLOCK_DUST
+#    WATER_DROP
+#    ITEM_TAKE
+#    MOB_APPEARANCE
+#    DRAGON_BREATH
+#    END_ROD
+#    DAMAGE_INDICATOR
+#    SWEEP_ATTACK
+#    FALLING_DUST
+#    TOTEM
+#    SPIT
